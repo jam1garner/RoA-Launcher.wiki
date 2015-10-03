@@ -11,8 +11,11 @@ You can hold left control while you start up in order to change settings. I did 
 
 ## Planned changes
 -Adding more features on how to switch out your files. (near future)
+
 -Fleshing out a GUI. I really hate GUIs. Just not my thing, so I'm gonna put it off. Feel free to contribute here if you would like. (In due time)
+
 -Possibly pull news from various sources (Once this seems worthwhile)
+
 -Adding support for downloading and installing (far out goal)
 
 I am just making this in some freetime, so I likely won't update it often but please enjoy and suggestions are appreciated alongside contributions.
