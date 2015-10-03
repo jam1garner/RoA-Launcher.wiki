@@ -9,6 +9,8 @@ Now, Music. Each music pack goes into a folder labelled 1 through x, x now being
 ## Changing settings
 You can hold left control while you start up in order to change settings. I did this so it is no hassle to launch when you have your setting saved, but you can still access them.
 
+Want to add the launcher to steam to sit beside the actual Rivals Client? Use the "Add non-steam game" selection in order to add it to your library. This will not replace your normal Rivals of Aether client so you can launch it as normal.
+
 ## Planned changes
 -Adding more features on how to switch out your files. (near future)
 
